@@ -4,7 +4,7 @@ A habit tracker that helps you stay consistent: a year-at-a-glance heatmap for e
 
 ## Support
 
-Questions, bug reports, or ideas? Email **CONTACT_EMAIL**. I read every message.
+Questions, bug reports, or ideas? Email **avsrevanth@icloud.com**. I read every message.
 
 **Common questions**
 
